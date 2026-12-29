@@ -105,7 +105,7 @@
       "id": "L4",
       "title": "視覺構圖法則",
       "book": "2.2 一般視覺構圖法則",
-      "live": false,
+      "live": true,
       "refs": [
         {
           "label": "",
@@ -120,7 +120,7 @@
       "id": "L5",
       "title": "數碼媒體創作的基本傳意設計原則",
       "book": "2.3 數碼媒體創作的基本傳意設計原則",
-      "live": false,
+      "live": true,
       "refs": [
         {
           "label": "色彩校正",
@@ -144,7 +144,7 @@
       "id": "L6",
       "title": "甘特圖",
       "book": "3.1 項目規劃和意念的演示方法",
-      "live": false,
+      "live": true,
       "refs": [
         {
           "label": "",
