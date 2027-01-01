@@ -2,7 +2,7 @@
 (function () {
   const LS_KEY = 'dat-media-3col-progress-v1';
   const BANK = window.MEDIA_BANK || { lessons: [] };
-  const LESSON_DATA = { L1: window.MEDIA_L1, L2: window.MEDIA_L2, L3: window.MEDIA_L3, L4: window.MEDIA_L4, L5: window.MEDIA_L5, L6: window.MEDIA_L6 };
+  const LESSON_DATA = { L1: window.MEDIA_L1, L2: window.MEDIA_L2, L3: window.MEDIA_L3, L4: window.MEDIA_L4, L5: window.MEDIA_L5, L6: window.MEDIA_L6, L7: window.MEDIA_L7, L8: window.MEDIA_L8, L9: window.MEDIA_L9, L10: window.MEDIA_L10, L11: window.MEDIA_L11, L12: window.MEDIA_L12, L13: window.MEDIA_L13, L14: window.MEDIA_L14 };
   function lessonData(id) { return LESSON_DATA[id] || { teach: '', practices: [], support: {} }; }
   const LESSONS = BANK.lessons || [];
 
